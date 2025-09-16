@@ -1,0 +1,18 @@
+{
+  "users":[
+    {
+      "id":1,
+      "name":"an",
+      "email":"an@gmail.com",
+      "age":18,
+      "password":123
+    },
+    {
+      "id": 2,
+      "name": "hoa",
+      "email": "hoa@gmail.com",
+      "age": 20,
+      "password": 456
+    }
+  ]
+}
